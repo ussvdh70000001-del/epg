@@ -43,7 +43,109 @@ MAP={
 'animal_planet':('アニマルプラネット',['AnimalPlanet.jp','jcom_120_186_65406']),'history_channel':('ヒストリーチャンネル',['History.jp','jcom_120_134_65534']),
 'cnn_j':('CNNj',['CNNj.jp','jcom_120_180_65406']),'bbc_news':('BBCニュース',['BBCNews.uk@AsiaPacific','jcom_120_257_65534']),
 'tbs_news':('TBS NEWS',['TBSNewsCS.jp','jcom_120_152_65406']),
+'bs_yoshimoto':('BSよしもと',['BSYoshimoto.jp','jcom_3_265_4']),
 }
+
+# aliases for the second playlist's tvg-ids
+MAP['bs01']=MAP['nhk_bsp_4k']
+MAP['bs02']=MAP['bs_ntv']
+MAP['bs03']=MAP['bs_asahi']
+MAP['bs04']=MAP['bs_tbs']
+MAP['bs05']=MAP['bs_tv_tokyo']
+MAP['bs06']=MAP['bs_fuji']
+MAP['bs07']=MAP['wowow_cinema']
+MAP['bs10']=MAP['bs10_star_channel']
+MAP['bs11']=MAP['nhk_bs']
+MAP['bs12']=MAP['wowow_prime']
+MAP['bs14']=MAP['green_channel']
+MAP['bs15']=MAP['animax']
+MAP['bs18']=MAP['js1']
+MAP['bs19']=MAP['js2']
+MAP['bs20']=MAP['wowow_live']
+MAP['bs21']=MAP['js3']
+MAP['bs22']=MAP['js4']
+MAP['bs23']=MAP['nihon_eiga']
+MAP['bs24']=MAP['disney_channel']
+MAP['bs25']=MAP['fishing_vision']
+MAP['bs26']=MAP['space_shower']
+MAP['bs31']=MAP['jcom_bs']
+MAP['cs01']=MAP['sky_a']
+MAP['cs02']=MAP['ntv_plus']
+MAP['cs03']=MAP['golf_network']
+MAP['cs04']=MAP['jidaigeki']
+MAP['cs05']=MAP['home_drama']
+MAP['cs06']=MAP['music_japan_tv']
+MAP['cs07']=MAP['kids_station']
+MAP['cs08']=MAP['discovery_channel']
+MAP['cs09']=MAP['history_channel']
+MAP['cs10']=MAP['natgeo']
+MAP['cs11']=MAP['tbs_news']
+MAP['cs12']=MAP['tabi_channel']
+MAP['cs13']=MAP['kayo_pops']
+MAP['cs15']=MAP['bbc_news']
+MAP['cs16']=MAP['cnn_j']
+MAP['cs17']=MAP['gaora']
+MAP['cs18']=MAP['mtv']
+MAP['cs19']=MAP['lala_tv']
+MAP['cs20']=MAP['family_geki']
+MAP['cs21']=MAP['mondo_tv']
+MAP['cs22']=MAP['eigeki']
+MAP['cs23']=MAP['disney_junior']
+MAP['cs24']=MAP['animal_planet']
+MAP['cs25']=MAP['cartoon_network']
+MAP['cs26']=MAP['fuji_tv_next']
+MAP['cs27']=MAP['toei_channel']
+MAP['cs28']=MAP['sky_stage']
+MAP['cs29']=MAP['channel_ginga']
+MAP['gd02']=MAP['nhk_e_tokyo']
+MAP['gd03']=MAP['ntv']
+MAP['gd04']=MAP['tbs']
+MAP['gd05']=MAP['fuji_tv']
+MAP['gd06']=MAP['tv_asahi']
+MAP['gd07']=MAP['tv_tokyo']
+MAP['gd08']=MAP['tokyo_mx_1']
+MAP['gx01']=MAP['mbs']
+MAP['gx02']=MAP['abc']
+MAP['gx03']=MAP['kansai_tv']
+MAP['gx04']=MAP['yomiuri_tv']
+MAP['gx05']=MAP['tv_osaka']
+MAP['gx06']=MAP['nhk_g_osaka']
+MAP['gx07']=MAP['sun_tv']
+MAP['nhk_g_tky']=MAP['nhk_g_tokyo']
+MAP.update({
+'action_channel':('アクションチャンネル',['AXN.jp', 'ActionChannel.jp', 'jcom_120_148_65406']),
+'at-x':('AT-X',['ATX.jp']),
+'bs08':('BS10プレミアム',['jcom_3_201_4']),
+'bs_11':('BS11',['BS11.jp', 'jcom_3_211_4']),
+'bs_12':('BS12',['BS12.jp', 'jcom_3_222_4']),
+'dlife':('Dlife',['Dlife.jp']),
+'fighting_tv_samurai':('FIGHTING TV サムライ',['FIGHTINGTVSamurai.jp']),
+'fuji_tv_one':('フジテレビONE',['FujiTVONE.jp']),
+'fuji_tv_two':('フジテレビTWO',['FujiTVTWO.jp']),
+'kbs-world_jp':('KBS WORLD',['KBSWorldJapan.jp']),
+'kntv':('KNTV',['KNTV.jp']),
+'mnet_jp':('Mnet',['MnetJapan.jp']),
+'music_on_tv':('MUSIC ON! TV',['MUSICONTV.jp']),
+'mystery_channel':('ミステリーチャンネル',['MysteryChannel.jp', 'jcom_120_153_65406']),
+'neco_ch':('映画・チャンネルNECO',['ChannelNECO.jp', 'jcom_120_151_65406']),
+'nittele_plus':('日テレプラス',['NittelePlus.jp', 'NipponTVPlus.jp']),
+'ntv_news24':('日テレNEWS24',['NTVNEWS24.jp']),
+'shogi_channel':('囲碁・将棋チャンネル',['IgoShogiChannel.jp']),
+'sport_live_plus':('スポーツライブ＋',['SportsLivePlus.jp']),
+'tbs_channel_1':('TBSチャンネル1',['TBSChannel1.jp']),
+'tbs_channel_2':('TBSチャンネル2',['TBSChannel2.jp']),
+'tetsu':('鉄道チャンネル',['TetsudoChannel.jp']),
+'the_cinema':('ザ・シネマ',['TheCinema.jp', 'jcom_120_133_65534']),
+'tokyo_mx2':('TOKYO MX2',['TOKYO・MX2_jp', 'TokyoMX2.jp']),
+'tv_asahi_channel_1':('テレ朝チャンネル1',['TVAsahiChannel1.jp']),
+'tv_asahi_channel_2':('テレ朝チャンネル2',['TVAsahiChannel2.jp']),
+'wowow_plus':('WOWOWプラス',['WOWOWPlus.jp', 'jcom_120_155_65406']),
+'weather_news':('ウェザーニュース',['SORAWeatherChannel.jp']),
+'pigoo_nsfw':('Pigoo',['Pigoo.jp']),
+'v_paradise_nsfw':('V☆パラダイス',['VParadise.jp']),
+'nouve_para':('ヌーヴェルパラダイス',['ParadiseTV.jp']),
+})
+
 def fetch(url):
     req=urllib.request.Request(url,headers={'User-Agent':'epg-builder/1.0'})
     return urllib.request.urlopen(req,timeout=120).read()
