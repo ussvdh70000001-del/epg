@@ -113,7 +113,6 @@ MAP['gx06']=MAP['nhk_g_osaka']
 MAP['gx07']=MAP['sun_tv']
 MAP['nhk_g_tky']=MAP['nhk_g_tokyo']
 MAP['kbs']=('KBS京都',['KBS京都_jp','jcom_2_42032_32102'])
-MAP['kbs_kyoto']=MAP['kbs']
 MAP.update({
 'action_channel':('アクションチャンネル',['AXN.jp', 'ActionChannel.jp', 'jcom_120_148_65406']),
 'at-x':('AT-X',['ATX.jp']),
