@@ -12,11 +12,18 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - run: python3 build_epg.py
-      - run: |
-          git config user.name github-actions
-          git config user.email actions@github.com
+          python-version: '3.x'
+      - run: python build_epg.py
+      - name: Commit guides.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add guides.xml
-          git diff --cached --quiet || git commit -m "update guides.xml"
+          git diff --cached --quiet || git commit -m "Update guides.xml"
           git push
+      - name: Purge jsDelivr cache
+        run: |
+          sleep 10
+          curl -s "https://purge.jsdelivr.net/gh/ussvdh70000001-del/epg@main/guides.xml"
+          curl -s "https://purge.jsdelivr.net/gh/ussvdh70000001-del/epg@latest/guides.xml"
+          curl -s "https://purge.jsdelivr.net/gh/ussvdh70000001-del/epg/guides.xml"
